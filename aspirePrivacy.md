@@ -5,7 +5,7 @@
 
 This Privacy Policy explains what information Aspire collects, how we use it, and what choices you have. Aspire is operated by Apperable ("we", "us", "our").
 
-If you have any questions about this policy, contact: **support@apperable.com**
+If you have any questions about this policy, contact: **apperableapps@gmail.com**
 
 ---
 
@@ -186,6 +186,7 @@ You can always view the current version at this page.
 For privacy questions or to exercise any privacy right:
 
 **Apperable**
-Email: support@apperable.com
+Mustafa Enes Demirkaya
+Email: apperableapps@gmail.com
 
 This is the only channel we use for privacy correspondence.
